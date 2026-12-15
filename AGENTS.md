@@ -6,6 +6,8 @@ Vor jeder Projektarbeit zuerst `PROJECT_CONTEXT.md`, `NEXT_STEPS.md`, `README.md
 
 ## Verbindliche Arbeitsregeln
 
+- Für jede öffentliche Beta und Final genau eine `SHA256SUMS.txt` mit einem SHA-256-Wert pro Download erstellen, prüfen und hochladen. Einzelne `.sha256`-Dateien nicht als Release-Anhänge veröffentlichen.
+
 - `PROJECT_CONTEXT.md` und `PROJECT_CONTEXT.de.md` beschreiben Struktur, Workflows, veröffentlichte Shortcuts und dauerhafte Sammlungsregeln.
 - `NEXT_STEPS.md` und `NEXT_STEPS.de.md` enthalten nur tatsächlich offene Aufgaben und bestätigte Probleme.
 - Root-Dateien bleiben für die Sammlung reserviert. Shortcut-spezifische Versionen, Changelogs, Release Notes, Privacy Reports, Checksums, Assets und Release-Dateien gehören in den jeweiligen Shortcut-Ordner.
