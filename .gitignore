@@ -2,3 +2,11 @@
 *.tmp
 *.log
 shortcuts/*/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+
+# Secrets & certificates
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
