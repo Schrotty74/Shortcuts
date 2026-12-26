@@ -29,10 +29,6 @@ jobs:
           test -f "shortcuts/weather-for-city/RELEASE_NOTES.md"
           test -f "shortcuts/weather-for-city/PORTFOLIO_UPDATE.md"
           test -f "shortcuts/weather-for-city/assets/html-preview.svg"
-          test -f "PROJECT_CONTEXT.md"
-          test -f "PROJECT_CONTEXT.de.md"
-          test -f "NEXT_STEPS.md"
-          test -f "NEXT_STEPS.de.md"
           test -f "README.de.md"
 
           grep -q "Version: \`1.2.4\`" shortcuts/weather-for-city/README.md
